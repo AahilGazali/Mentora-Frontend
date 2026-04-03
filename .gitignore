@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Env and secrets
+.env
+.env.local
+.env.*.local
+
+# Next.js
+.next/
+out/
+tsconfig.tsbuildinfo
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.log

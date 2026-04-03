@@ -1,0 +1,142 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0d1210;
+  --bg-secondary: #141c18;
+  --bg-tertiary: #1d2a24;
+  --accent-primary: #9ad18b;
+  --accent-secondary: #78c2a4;
+  --accent-mentor: #b7d99b;
+  --accent-student: #8fd3b0;
+  --text-primary: #e8efe9;
+  --text-secondary: #a8b6ab;
+  --text-tertiary: #75857a;
+  --border: #2a3a31;
+  --border-active: #9ad18b;
+  --danger: #ff8d7a;
+  --success: #7ed0a2;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 700px at 85% -10%, rgba(154, 209, 139, 0.14), transparent 45%),
+    radial-gradient(900px 500px at -10% 20%, rgba(120, 194, 164, 0.12), transparent 40%),
+    var(--bg-primary);
+  color: var(--text-primary);
+  font-family: "DM Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "DM Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+code,
+pre,
+kbd {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.glass {
+  background: rgba(20, 30, 25, 0.72);
+  border: 1px solid rgba(63, 84, 70, 0.55);
+  backdrop-filter: blur(14px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.02),
+    0 8px 24px rgba(3, 8, 16, 0.35);
+}
+
+.accent-border {
+  border-color: rgba(154, 209, 139, 0.55);
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid rgba(154, 209, 139, 0.8);
+  outline-offset: 2px;
+}
+
+/* Project-wide utility overrides to remove blue/cyan palette quickly */
+.text-indigo-50,
+.text-indigo-100,
+.text-indigo-200,
+.text-indigo-300,
+.text-indigo-400,
+.text-indigo-500,
+.text-indigo-600 {
+  color: #b7d99b !important;
+}
+
+.bg-indigo-400,
+.bg-indigo-500,
+.bg-indigo-600 {
+  background-color: #7ea96f !important;
+}
+
+.hover\:bg-indigo-400:hover,
+.hover\:bg-indigo-500:hover,
+.hover\:bg-indigo-600:hover {
+  background-color: #91be81 !important;
+}
+
+.border-indigo-300,
+.border-indigo-400,
+.border-indigo-500,
+.border-indigo-600 {
+  border-color: #9ad18b !important;
+}
+
+.ring-indigo-300,
+.ring-indigo-400,
+.ring-indigo-500,
+.ring-indigo-600 {
+  --tw-ring-color: rgba(154, 209, 139, 0.45) !important;
+}
+
+.text-cyan-100,
+.text-cyan-200,
+.text-cyan-300,
+.text-cyan-400,
+.text-cyan-500 {
+  color: #8fd3b0 !important;
+}
+
+.bg-cyan-400\/10,
+.bg-cyan-400\/15,
+.bg-cyan-500\/10,
+.bg-cyan-500\/15 {
+  background-color: rgba(120, 194, 164, 0.14) !important;
+}
+
+.border-cyan-300,
+.border-cyan-400,
+.border-cyan-400\/70,
+.border-cyan-500 {
+  border-color: rgba(120, 194, 164, 0.62) !important;
+}
+
